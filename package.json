@@ -1,0 +1,20 @@
+{
+  "name": "codex-computer-use-mcp",
+  "version": "0.1.0",
+  "description": "Use Codex's Computer Use from Claude Code, Cursor or any MCP client (macOS).",
+  "license": "MIT",
+  "type": "module",
+  "bin": { "codex-computer-use-mcp": "./bin/codex-computer-use-mcp" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "engines": { "node": ">=22.18" },
+  "os": ["darwin"],
+  "scripts": {
+    "start": "node src/cli.ts serve",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test 'test/**/*.test.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "typescript": "7.0.2"
+  }
+}
